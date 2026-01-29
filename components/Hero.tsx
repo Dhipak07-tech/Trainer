@@ -52,9 +52,9 @@ export const Hero: React.FC = () => {
               <div className="absolute -inset-1 bg-gradient-to-r from-cyan-500 to-purple-600 rounded-3xl blur opacity-30 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
               <div className="relative glass-card rounded-3xl overflow-hidden aspect-[4/5] lg:aspect-auto h-[500px] lg:h-[600px]">
                 <img 
-                  src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&q=80&w=800" 
+                  src="https://images.unsplash.com/photo-1487956382158-bb926046304a?auto=format&fit=crop&q=80&w=900" 
                   className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" 
-                  alt="Athlete"
+                  alt="Male athlete lifting weights"
                 />
                 <div className="absolute bottom-6 left-6 right-6 p-6 glass-card rounded-2xl border-white/10 z-20">
                   <div className="flex justify-between items-center mb-2">
